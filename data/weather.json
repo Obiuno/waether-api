@@ -13,25 +13,25 @@
   ],
   "base": "stations",
   "main": {
-    "temp": 37.22,
-    "feels_like": 34.74,
-    "temp_min": 37.22,
-    "temp_max": 37.22,
-    "pressure": 1010,
-    "humidity": 14,
-    "sea_level": 1010,
-    "grnd_level": 1010
+    "temp": 29.73,
+    "feels_like": 28.81,
+    "temp_min": 29.73,
+    "temp_max": 29.73,
+    "pressure": 1009,
+    "humidity": 34,
+    "sea_level": 1009,
+    "grnd_level": 1009
   },
   "visibility": 10000,
   "wind": {
-    "speed": 1.8,
-    "deg": 93,
-    "gust": 2.41
+    "speed": 3.13,
+    "deg": 195,
+    "gust": 6.91
   },
   "clouds": {
-    "all": 3
+    "all": 1
   },
-  "dt": 1797680723,
+  "dt": 1797698500,
   "sys": {
     "country": "NG",
     "sunrise": 1797659389,
@@ -41,5 +41,5 @@
   "id": 2332453,
   "name": "Lagos",
   "cod": 200,
-  "_last_updated_utc": "2026-12-19T11:45:24.056Z"
+  "_last_updated_utc": "2026-12-19T16:49:48.964Z"
 }
