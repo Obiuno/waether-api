@@ -5,41 +5,41 @@
   },
   "weather": [
     {
-      "id": 803,
+      "id": 802,
       "main": "Clouds",
-      "description": "broken clouds",
-      "icon": "04d"
+      "description": "scattered clouds",
+      "icon": "03n"
     }
   ],
   "base": "stations",
   "main": {
-    "temp": 31.03,
-    "feels_like": 35.16,
-    "temp_min": 31.03,
-    "temp_max": 31.03,
-    "pressure": 1008,
-    "humidity": 61,
-    "sea_level": 1008,
-    "grnd_level": 1008
+    "temp": 25.52,
+    "feels_like": 26.5,
+    "temp_min": 25.52,
+    "temp_max": 25.52,
+    "pressure": 1011,
+    "humidity": 91,
+    "sea_level": 1011,
+    "grnd_level": 1011
   },
   "visibility": 10000,
   "wind": {
-    "speed": 3.88,
-    "deg": 212,
-    "gust": 4.55
+    "speed": 0.73,
+    "deg": 260,
+    "gust": 0.83
   },
   "clouds": {
-    "all": 79
+    "all": 37
   },
-  "dt": 1798473422,
+  "dt": 1798507924,
   "sys": {
     "country": "NG",
-    "sunrise": 1798437244,
-    "sunset": 1798479515
+    "sunrise": 1798523671,
+    "sunset": 1798565945
   },
   "timezone": 3600,
   "id": 2332453,
   "name": "Lagos",
   "cod": 200,
-  "_last_updated_utc": "2026-12-28T16:01:20.480Z"
+  "_last_updated_utc": "2026-12-29T01:39:25.859Z"
 }
